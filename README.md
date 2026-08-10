@@ -549,7 +549,7 @@ SOFTWARE.
 - MITRE ATT&CK framework
 
 ### Contributors
-- **Your Name** - Project Lead & Developer
+- **Debjit Das** - Project Lead & Developer
 - **Open Source Community** - Feedback and contributions
 
 ---
