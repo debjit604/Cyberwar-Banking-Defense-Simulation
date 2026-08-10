@@ -1,0 +1,9 @@
+name: Data Breach
+base_success_rate: 0.4
+avg_recovery_cost: 1000000
+days_of_downtime: 3
+risk_modifier:
+  iam: 0.6
+  encryption: 0.7
+  siem: 0.5
+  firewall: 0.2

@@ -1,0 +1,9 @@
+name: Ransomware Attack
+base_success_rate: 0.6
+avg_recovery_cost: 500000
+days_of_downtime: 5
+risk_modifier:
+  edr: 0.7
+  backup_strategy: 0.8
+  email_filtering: 0.5
+  siem: 0.3

@@ -1,0 +1,71 @@
+.attack-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.stat-item {
+    text-align: center;
+    padding: 10px;
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 6px;
+}
+
+.stat-label {
+    display: block;
+    font-size: 11px;
+    color: #8899bb;
+    text-transform: uppercase;
+}
+
+.stat-value {
+    display: block;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 3px;
+}
+
+.attack-list {
+    margin-top: 15px;
+}
+
+.attack-list-header {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 10px;
+    padding: 8px 10px;
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 12px;
+    color: #8899bb;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+.attack-row {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 10px;
+    padding: 6px 10px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    font-size: 14px;
+    align-items: center;
+}
+
+.attack-row.success {
+    background: rgba(220, 53, 69, 0.05);
+}
+
+.attack-row.blocked {
+    background: rgba(40, 167, 69, 0.05);
+}
+
+.text-danger {
+    color: #dc3545;
+}
+
+.text-success {
+    color: #28a745;
+}

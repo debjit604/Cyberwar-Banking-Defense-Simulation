@@ -1,0 +1,9 @@
+name: DDoS Attack
+base_success_rate: 0.5
+avg_recovery_cost: 250000
+days_of_downtime: 2
+risk_modifier:
+  waf: 0.6
+  bandwidth: 0.4
+  cdn: 0.5
+  firewall: 0.3
